@@ -1,4 +1,10 @@
-# Markdown Syntax Practise
+# Table of Content
+
+[Markdown Syntax Demo](#Markdown-Syntax-Demo)
+
+[How to create a Table](#How-to-create-a-Table)
+
+# Markdown Syntax Demo
 
 We are going to learn the following:
 
@@ -7,7 +13,7 @@ We are going to learn the following:
 * Creating a Link to a Web and Email Address
 * Table of Content
 
-## How to create a Table?
+## How to create a Table
 
 S No | Name | Roll No | Interests
 --- | --- | --- | ---
@@ -19,8 +25,15 @@ S No | Name | Roll No | Interests
 
 ## Creating a Link to a Web and Email Address
 
+### Creating a Link to a Web and Email Address
 
-## Upload the Image
+Web Link Address
 
+[Maharaja Agresen College](http://mac.du.ac.in/)
+
+
+### Upload the Image
+
+![EV New Model](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-08-22%20at%202.57.18%20AM.png)
 
  
