@@ -24,14 +24,17 @@ To know more, visit: [WordPress Website](https://wordpress.com/?aff=27964)
 1. Choose your username and create your own password.
 1. Click 0n **Create Your Account** as a final step.
 
-
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-08%20at%204.19.23%20PM.png)
 
 ***
 Note: Use an available username, verify your Email Address before proceeding.
 
 ***
 ### How to Get a Domain?
-1. On the next screen, enter your website name or any keywords that describe it or any domain name of your preference.
+1. On the next screen, enter your website name or any domain name of your preference.
+
+
+
 1. Choose the free name from the suggested ones.
 1. On the next screen, click on Start with a Free Website.
 1. You will be redirected to your new site's dashboard.
