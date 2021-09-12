@@ -32,10 +32,10 @@ Note: Use an available username, verify your Email Address before proceeding.
 ***
 ### How to Get a Domain?
 1. On the next screen, enter your website name or any domain name of your preference.
-
-
-
 1. Choose the free name from the suggested ones.
+
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-12%20at%205.13.48%20PM.png)
+
 1. On the next screen, click on Start with a Free Website.
 1. You will be redirected to your new site's dashboard.
 1. For basic setup, complete the checkpoints listed under Site Setup.
