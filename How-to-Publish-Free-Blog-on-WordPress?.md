@@ -1,0 +1,98 @@
+# How to Publish a Free Blog on WordPress?
+This is a technical documentation of how to publish a free blog on WordPress.
+
+## About WordPress
+WordPress is the most popular and easiest software for creating a website or a blog. This documentation will outline the steps of creating a free WordPress Blog.
+To know more, visit: [WordPress Website](https://wordpress.com/?aff=27964)
+
+## Table of Contents
+* How to Create an Account?
+* How to Get a Domain?
+* How to Name The Site?
+* How To Create a Page?
+* How to Create a Menu?
+* How to Edit The Pages?
+* How To Upload a Post?
+
+### How to Create an Account?
+1. Visit the site: WordPress
+1. Click on **Start Your Website**.
+
+
+1. Enter your Email Address.
+1. Choose your username and create your own password.
+1. Click 0n **Create Your Account** as a final step.
+
+
+***
+Note: Use an available username, verify your Email Address before proceeding.
+
+***
+### How to Get a Domain?
+1. On the next screen, enter your website name or any keywords that describe it or any domain name of your preference.
+1. Choose the free name from the suggested ones.
+1. On the next screen, click on Start with a Free Website.
+1. You will be redirected to your new site's dashboard.
+1. For basic setup, complete the checkpoints listed under Site Setup.
+
+### How to Name The Site?
+1. Click on Name your Site on My Site Page.
+1. Enter a title.
+
+1. Click on Save Setting.
+
+1. Click on Return to My Home.
+
+### How To Create a Page?
+1. Click on pages > Add New on the sidebar of the dashboard.
+
+
+1. Select a layout of your preference.
+
+1. If you'd rather not use a page, click Blank Page and edit.
+1. Click on Publish
+
+### How to Create a Menu?
+1. Click on Appearance > Menus.
+ 
+1. On the next screen, click on Create New Menu.
+
+1. Select menu location.
+1. give a name to your menu.
+1. Click on next.
+  
+1. Click on Add Items, add all the created pages.
+1. Click on Save Changes.
+ 
+### How to Edit The Pages?
+1. Go to the dashboard.
+1. Click on the Meatball Menu (Three dots) icon on the right side of the page.
+1. Click on Edit.
+
+1. The pages have different blocks, click on any to start editing.
+1. Click on the Plus sign to get more options or visit the sidebar.
+1. After editing, click on Update to save the changes.
+ 
+### How To Upload a Post?
+1. Go to the dashboard.
+1. Click on Post > Add New.
+ 
+1. On the next screen add a title and start typing to get more options.
+1. You will find more options on the sidebar and by clicking the Plus Sign.
+  
+1. Click on Publish to get the pre-publish checks.
+1. Again click on Publish to upload the post.
+
+***
+NOTE: You can edit or delete the post later.
+
+***
+
+
+
+
+
+
+
+
+
