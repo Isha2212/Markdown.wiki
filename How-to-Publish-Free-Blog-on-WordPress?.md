@@ -43,12 +43,15 @@ Note: Use an available username, verify your Email Address before proceeding.
 1. You will be redirected to your new site's dashboard.
 1. For basic setup, complete the checkpoints listed under Site Setup.
 
+![start your website option](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-12%20at%205.15.02%20PM.png  ### How to Name The Site?)
 
-
+***
 ### How to Name The Site?
 1. Click on Name your Site on My Site Page.
-1. Enter a title.
 
+
+
+1. Enter your site title.
 1. Click on Save Setting.
 
 1. Click on Return to My Home.
