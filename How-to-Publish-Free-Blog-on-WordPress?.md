@@ -110,10 +110,12 @@ Note: Use an available username, verify your Email Address before proceeding.
 1. On the next screen add a title and start typing to get more options.
 1. You will find more options on the sidebar and by clicking the Plus Sign.
 
-
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/22.png)
   
 1. Click on Publish to get the pre-publish checks.
 1. Again click on Publish to upload the post.
+
+
 
 ***
 NOTE: You can edit or delete the post later.
