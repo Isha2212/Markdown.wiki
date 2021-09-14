@@ -54,12 +54,13 @@ Note: Use an available username, verify your Email Address before proceeding.
 1. Enter your site title.
 1. Click on Save Setting.
 
-
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-12%20at%205.18.04%20PM.png)
 
 1. Click on Return to My Home.
 
 ### How To Create a Page?
 1. Click on pages > Add New on the sidebar of the dashboard.
+
 
 
 1. Select a layout of your preference.
