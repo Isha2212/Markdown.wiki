@@ -85,10 +85,12 @@ Note: Use an available username, verify your Email Address before proceeding.
 1. give a name to your menu.
 1. Click on next.
 
-
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/3.png)
   
 1. Click on Add Items, add all the created pages.
 1. Click on Save Changes.
+
+
  
 ### How to Edit The Pages?
 1. Go to the dashboard.
