@@ -103,7 +103,7 @@ Note: Use an available username, verify your Email Address before proceeding.
 1. Click on the Plus sign to get more options or visit the sidebar.
 1. After editing, click on Update to save the changes.
  
-
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/PART%202.png)
 
 ### How To Upload a Post?
 1. Go to the dashboard.
