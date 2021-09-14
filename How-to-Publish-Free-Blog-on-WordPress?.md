@@ -97,10 +97,14 @@ Note: Use an available username, verify your Email Address before proceeding.
 1. Click on the Meatball Menu (Three dots) icon on the right side of the page.
 1. Click on Edit.
 
+
+
 1. The pages have different blocks, click on any to start editing.
 1. Click on the Plus sign to get more options or visit the sidebar.
 1. After editing, click on Update to save the changes.
  
+
+
 ### How To Upload a Post?
 1. Go to the dashboard.
 1. Click on Post > Add New.
@@ -115,7 +119,7 @@ Note: Use an available username, verify your Email Address before proceeding.
 1. Click on Publish to get the pre-publish checks.
 1. Again click on Publish to upload the post.
 
-
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/33.png)
 
 ***
 NOTE: You can edit or delete the post later.
