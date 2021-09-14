@@ -17,13 +17,13 @@ To know more, visit: [WordPress Website](https://wordpress.com/?aff=27964)
 
 ### How to Create an Account?
 1. Visit the site: WordPress
-1. Click on **Start Your Website**.
+2. Click on **Start Your Website**.
 
 ![start your website option](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-08%20at%204.16.53%20PM.png)
 
-1. Enter your Email Address.
-1. Choose your username and create your own password.
-1. Click 0n **Create Your Account** as a final step.
+3. Enter your Email Address.
+4. Choose your username and create your own password.
+5. Click 0n **Create Your Account** as a final step.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-08%20at%204.19.23%20PM.png)
 
