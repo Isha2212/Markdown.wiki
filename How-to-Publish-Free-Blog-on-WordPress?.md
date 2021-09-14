@@ -90,7 +90,7 @@ Note: Use an available username, verify your Email Address before proceeding.
 1. Click on Add Items, add all the created pages.
 1. Click on Save Changes.
 
-
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/4.png)
  
 ### How to Edit The Pages?
 1. Go to the dashboard.
