@@ -61,12 +61,11 @@ Note: Use an available username, verify your Email Address before proceeding.
 ### How To Create a Page?
 1. Click on pages > Add New on the sidebar of the dashboard.
 
-![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/1.png)
+
 
 1. Select a layout of your preference.
 1. If you'd rather not use a page, click Blank Page and edit.
 
-![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/2.png)
 
 
 1. Click on Publish.
@@ -76,11 +75,17 @@ Note: Use an available username, verify your Email Address before proceeding.
 ### How to Create a Menu?
 1. Click on Appearance > Menus.
  
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/1.png)
+
 1. On the next screen, click on Create New Menu.
+
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/2.png)
 
 1. Select menu location.
 1. give a name to your menu.
 1. Click on next.
+
+
   
 1. Click on Add Items, add all the created pages.
 1. Click on Save Changes.
