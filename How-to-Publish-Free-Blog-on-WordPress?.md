@@ -104,9 +104,13 @@ Note: Use an available username, verify your Email Address before proceeding.
 ### How To Upload a Post?
 1. Go to the dashboard.
 1. Click on Post > Add New.
+
+![create your free blog](github.com/Isha2212/Markdown-Practise-1/blob/main/11.png)
  
 1. On the next screen add a title and start typing to get more options.
 1. You will find more options on the sidebar and by clicking the Plus Sign.
+
+
   
 1. Click on Publish to get the pre-publish checks.
 1. Again click on Publish to upload the post.
