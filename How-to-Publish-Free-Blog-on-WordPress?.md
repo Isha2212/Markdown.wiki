@@ -11,7 +11,7 @@ To know more, visit: [WordPress Website](https://wordpress.com/?aff=27964)
 * [How To Create a Page?](#How-To-Create-a-Page)
 * [How to Create a Menu?](#How-to-Create-a-Menu)
 * [How to Edit The Pages?](#How-to-Edit-The-Pages)
-* [How To Upload a Post?](How-To-Upload-a-Post)
+* [How To Upload a Post?](#How-To-Upload-a-Post)
 
 ***
 
