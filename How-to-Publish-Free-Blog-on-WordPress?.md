@@ -5,7 +5,7 @@ WordPress is the most popular and easiest software for creating a website or a b
 To know more, visit: [WordPress Website](https://wordpress.com/?aff=27964)
 
 ## Table of Contents
-[How to Create an Account?](#How-to-Create-an-Account?)
+[How to Create an Account?](###How-to-Create-an-Account?)
 
 [How to Get a Domain?](How-to-Get-a-Domain?)
 
