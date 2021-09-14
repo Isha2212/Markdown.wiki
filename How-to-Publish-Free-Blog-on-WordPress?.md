@@ -48,16 +48,16 @@ NOTE: Use an available username, verify your Email Address before proceeding.
 
 ***
 ### How to Name The Site?
-1. Click on Name your Site on My Site Page.
+1. Click on **Name your Site** on My Site Page.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-12%20at%205.15.02%20PM.png)
 
 1. Enter your site title.
-1. Click on Save Setting.
+1. Click on ****Save Setting****.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-12%20at%205.18.04%20PM.png)
 
-1. Click on Return to My Home.
+1. Click on ****Return to My Home****.
 
 ***
 
@@ -86,14 +86,14 @@ NOTE: Use an available username, verify your Email Address before proceeding.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/2.png)
 
-1. Select menu location.
-1. give a name to your menu.
+1. Select ****menu**** location.
+1. Give a name to your menu.
 1. Click on next.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/3.png)
   
 1. Click on Add Items, add all the created pages.
-1. Click on Save Changes.
+1. Click on ****Save Changes****.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/4.png)
 
@@ -132,7 +132,10 @@ NOTE: Use an available username, verify your Email Address before proceeding.
 
 ***
 NOTE: You can edit or delete the post later.
+***
 
+***
+Tip: You can navigate to any section of the documentation using the Quick Links on the My Home page.
 ***
 
 
