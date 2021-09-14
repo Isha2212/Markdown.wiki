@@ -97,7 +97,7 @@ Note: Use an available username, verify your Email Address before proceeding.
 1. Click on the Meatball Menu (Three dots) icon on the right side of the page.
 1. Click on Edit.
 
-
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/part%201.png)
 
 1. The pages have different blocks, click on any to start editing.
 1. Click on the Plus sign to get more options or visit the sidebar.
