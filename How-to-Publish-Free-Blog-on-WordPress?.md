@@ -66,7 +66,7 @@ Note: Use an available username, verify your Email Address before proceeding.
 1. Select a layout of your preference.
 1. If you'd rather not use a page, click Blank Page and edit.
 
-
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/part%2022.png)
 
 1. Click on Publish.
 
