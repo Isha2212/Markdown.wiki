@@ -33,16 +33,16 @@ NOTE: Use an available username, verify your Email Address before proceeding.
 ***
 ### How to Get a Domain?
 1. On the next screen, enter your website name or any domain name of your preference.
-1. Choose the free name from the suggested ones.
+2. Choose the free name from the suggested ones.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-12%20at%205.13.48%20PM.png)
 
-1. On the next page, click on Start with a Free Website.
+3. On the next page, click on Start with a Free Website.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-12%20at%205.14.22%20PM.png)
 
-1. You will be redirected to your new site's dashboard.
-1. For basic setup, complete the checkpoints listed under Site Setup.
+4. You will be redirected to your new site's dashboard.
+5. For basic setup, complete the checkpoints listed under Site Setup.
 
 ![start your website option](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-12%20at%205.15.02%20PM.png)
 
@@ -52,12 +52,12 @@ NOTE: Use an available username, verify your Email Address before proceeding.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-12%20at%205.15.02%20PM.png)
 
-1. Enter your site title.
-1. Click on ****Save Setting****.
+2. Enter your site title.
+3. Click on ****Save Setting****.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-12%20at%205.18.04%20PM.png)
 
-1. Click on ****Return to My Home****.
+4. Click on ****Return to My Home****.
 
 ***
 
@@ -66,12 +66,12 @@ NOTE: Use an available username, verify your Email Address before proceeding.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/part%2011.png)
 
-1. Select a layout of your preference.
-1. If you'd rather not use a page, click Blank Page and edit.
+2. Select a layout of your preference.
+3. If you'd rather not use a page, click Blank Page and edit.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/part%2022.png)
 
-1. Click on Publish.
+4. Click on Publish.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/part%2033.png)
 
@@ -82,18 +82,18 @@ NOTE: Use an available username, verify your Email Address before proceeding.
  
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/1.png)
 
-1. On the next screen, click on Create New Menu.
+2. On the next screen, click on Create New Menu.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/2.png)
 
-1. Select ****menu**** location.
-1. Give a name to your menu.
-1. Click on next.
+3. Select ****menu**** location.
+4. Give a name to your menu.
+5. Click on next.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/3.png)
   
-1. Click on Add Items, add all the created pages.
-1. Click on ****Save Changes****.
+6. Click on Add Items, add all the created pages.
+7. Click on ****Save Changes****.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/4.png)
 
@@ -101,14 +101,14 @@ NOTE: Use an available username, verify your Email Address before proceeding.
  
 ### How to Edit The Pages?
 1. Go to the dashboard.
-1. Click on the Meatball Menu (Three dots) icon on the right side of the page.
-1. Click on Edit.
+2. Click on the Meatball Menu (Three dots) icon on the right side of the page.
+3. Click on Edit.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/part%201.png)
 
-1. The pages have different blocks, click on any to start editing.
-1. Click on the Plus sign to get more options or visit the sidebar.
-1. After editing, click on Update to save the changes.
+4. The pages have different blocks, click on any to start editing.
+5. Click on the Plus sign to get more options or visit the sidebar.
+6. After editing, click on Update to save the changes.
  
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/PART%202.png)
 
@@ -116,17 +116,17 @@ NOTE: Use an available username, verify your Email Address before proceeding.
 
 ### How To Upload a Post?
 1. Go to the dashboard.
-1. Click on Post > Add New.
+2. Click on Post > Add New.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/11.png)
  
-1. On the next screen add a title and start typing to get more options.
-1. You will find more options on the sidebar and by clicking the Plus Sign.
+3. On the next screen add a title and start typing to get more options.
+4. You will find more options on the sidebar and by clicking the Plus Sign.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/22.png)
   
-1. Click on Publish to get the pre-publish checks.
-1. Again click on Publish to upload the post.
+5. Click on Publish to get the pre-publish checks.
+6. Again click on Publish to upload the post.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/33.png)
 
