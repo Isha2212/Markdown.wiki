@@ -64,11 +64,14 @@ Note: Use an available username, verify your Email Address before proceeding.
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/1.png)
 
 1. Select a layout of your preference.
-
-
-
 1. If you'd rather not use a page, click Blank Page and edit.
-1. Click on Publish
+
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/2.png)
+
+
+1. Click on Publish.
+
+
 
 ### How to Create a Menu?
 1. Click on Appearance > Menus.
