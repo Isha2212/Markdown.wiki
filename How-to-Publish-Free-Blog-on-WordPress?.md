@@ -1,4 +1,3 @@
-# How to Publish a Free Blog on WordPress?
 This is a technical documentation of how to publish a free blog on WordPress.
 
 ## About WordPress
@@ -6,13 +5,15 @@ WordPress is the most popular and easiest software for creating a website or a b
 To know more, visit: [WordPress Website](https://wordpress.com/?aff=27964)
 
 ## Table of Contents
-* How to Create an Account?
-* How to Get a Domain?
-* How to Name The Site?
-* How To Create a Page?
-* How to Create a Menu?
-* How to Edit The Pages?
-* How To Upload a Post?
+* [How to Create an Account?](How-to-Create-an-Account?)
+* [How to Get a Domain?](How-to-Get-a-Domain?)
+* [How to Name The Site?](How-to-Name-The-Site?)
+* [How To Create a Page?](How-To-Create-a-Page?)
+* [How to Create a Menu?](How-to-Create-a-Menu?)
+* [How to Edit The Pages?](How-to-Edit-The-Pages?)
+* [How To Upload a Post?](How-To-Upload-a-Post?)
+
+***
 
 ### How to Create an Account?
 1. Visit the site: WordPress
@@ -27,7 +28,7 @@ To know more, visit: [WordPress Website](https://wordpress.com/?aff=27964)
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/Screenshot%202021-09-08%20at%204.19.23%20PM.png)
 
 ***
-Note: Use an available username, verify your Email Address before proceeding.
+NOTE: Use an available username, verify your Email Address before proceeding.
 
 ***
 ### How to Get a Domain?
@@ -58,6 +59,8 @@ Note: Use an available username, verify your Email Address before proceeding.
 
 1. Click on Return to My Home.
 
+***
+
 ### How To Create a Page?
 1. Click on pages > Add New on the sidebar of the dashboard.
 
@@ -70,7 +73,9 @@ Note: Use an available username, verify your Email Address before proceeding.
 
 1. Click on Publish.
 
+![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/part%2033.png)
 
+***
 
 ### How to Create a Menu?
 1. Click on Appearance > Menus.
@@ -91,6 +96,8 @@ Note: Use an available username, verify your Email Address before proceeding.
 1. Click on Save Changes.
 
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/4.png)
+
+***
  
 ### How to Edit The Pages?
 1. Go to the dashboard.
@@ -104,6 +111,8 @@ Note: Use an available username, verify your Email Address before proceeding.
 1. After editing, click on Update to save the changes.
  
 ![create your free blog](https://github.com/Isha2212/Markdown-Practise-1/blob/main/PART%202.png)
+
+***
 
 ### How To Upload a Post?
 1. Go to the dashboard.
